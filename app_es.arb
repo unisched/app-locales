@@ -517,5 +517,50 @@
         "type": "String"
       }
     }
+  },
+  "homePageUniversityTabVideoCardSemantics": "{title}. Autor: {author}. Fecha de publicación: {published}",
+  "@homePageUniversityTabVideoCardSemantics": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "author": {
+        "type": "String"
+      },
+      "published": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPageSectionAppearanceGlassEffects": "Transparencia",
+  "settingsPageSectionAppearanceGlassEffectsDescription": "Controla el desenfoque y la transparencia de la interfaz",
+  "eventsFeedComponentCardSemantics": "{title}. Lugar: {location}. Fecha: {date}",
+  "@eventsFeedComponentCardSemantics": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "location": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "userBottomSheetActionVoteForFeatures": "Propón y vota funciones",
+  "scheduleSettingsPageItemDefaultScheduleView": "Formato de horario favorito",
+  "scheduleFeatureViewModeDay": "Clases del día",
+  "scheduleFeatureViewModeWeek": "Clases de la semana",
+  "scheduleFeatureViewModeShowWeek": "Ver semana",
+  "scheduleFeatureViewModeShowDay": "Ver día",
+  "scheduleFeatureAnnouncementDismiss": "Ocultar notificaciones",
+  "scheduleFeatureWeekSelectorSemantics": "Semana del {range}",
+  "@scheduleFeatureWeekSelectorSemantics": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
   }
 }
