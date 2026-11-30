@@ -526,5 +526,41 @@
       }
     }
   },
-  "lessonReminderOffsetPreviousLessonEnd": "Nach der vorherigen Stunde"
+  "lessonReminderOffsetPreviousLessonEnd": "Nach der vorherigen Stunde",
+  "settingsPageSectionAppearanceGlassEffects": "Transparenz",
+  "settingsPageSectionAppearanceGlassEffectsDescription": "Weichzeichnung und Transparenz der Oberfläche anpassen",
+  "notificationsSettingsPageItemLessonRemindersUnavailableDescription": "Aktiviere Benachrichtigungen, die Hintergrundaktualisierung und wähle einen Stundenplan aus, um Erinnerungen zu erhalten.",
+  "notificationsSettingsPageItemExactAlarmPermissionDescription": "Erlaube genaue Alarme, damit Erinnerungen an Vorlesungen pünktlich ankommen.",
+  "lessonReminderBodyPreviousLessonEnd": "Pause endet · {time}",
+  "@lessonReminderBodyPreviousLessonEnd": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "lessonReminderLocationOnline": "Die Veranstaltung findet online statt",
+  "lessonReminderLocationOffline": "Die Veranstaltung findet in {location} statt",
+  "@lessonReminderLocationOffline": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "lessonReminderMultipleTitle": "Ein paar Kurse",
+  "lessonReminderMultipleBody": "Zu dieser Zeit hast du ein paar Kurse. Überprüfe deinen Stundenplan und blende unnötige Untergruppen oder Kurse in den Einstellungen aus.",
+  "lessonReminderChannelDescription": "Benachrichtigungen vor Kursbeginn",
+  "scheduleSettingsPageSectionBackgroundSync": "Hintergrund-Sync",
+  "scheduleSettingsPageItemBackgroundSync": "Hauptstundenplan im Hintergrund synchronisieren",
+  "scheduleSettingsPageItemBackgroundSyncDescription": "Den aktuellen Stundenplan regelmäßig herunterladen, damit er schneller öffnet und offline verfügbar ist",
+  "scheduleSettingsPageItemBackgroundSyncInterval": "Synchronisierungsintervall",
+  "scheduleSettingsPageItemCacheFavoritesDescription": "Praktisch, wenn du mehrere Fächer studierst",
+  "scheduleSettingsPageItemBackgroundSyncPlatformNoteDescription": "iOS entscheidet selbst, wann die Hintergrundaktualisierung ausgeführt wird, daher kann sie seltener als im gewählten Intervall stattfinden",
+  "scheduleSettingsPageItemDefaultScheduleView": "Lieblingsansicht des Stundenplans",
+  "scheduleFeatureViewModeDay": "Tagesansicht",
+  "scheduleFeatureViewModeWeek": "Wochenansicht",
+  "scheduleFeatureViewModeShowWeek": "Woche anzeigen",
+  "scheduleFeatureViewModeShowDay": "Tag anzeigen",
+  "scheduleFeatureAnnouncementDismiss": "Ankündigung ausblenden"
 }
