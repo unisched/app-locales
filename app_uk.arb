@@ -562,5 +562,21 @@
         "type": "String"
       }
     }
-  }
+  },
+  "unifiedSearchTypeSchedule": "Розклад",
+  "unifiedSearchTypeInstitution": "Університет",
+  "unifiedSearchTypeScientific": "Наука",
+  "unifiedSearchRemoteHint": "Введи запит, щоб знайти відповідь",
+  "unifiedSearchSubmitQuery": "Шукати «{query}»",
+  "@unifiedSearchSubmitQuery": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "unifiedSearchErrorRephraseTitle": "Спробуй перефразувати свій запит",
+  "unifiedSearchErrorRephraseDescription": "Схоже, такий запит не вдалося обробити. Опиши його іншими словами та спробуй ще раз.",
+  "unifiedSearchErrorRateLimitTitle": "Зачекай трохи",
+  "unifiedSearchErrorRateLimitDescription": "Кількість пошукових запитів обмежена, тож спробуй пошукати ще раз за кілька хвилин."
 }
