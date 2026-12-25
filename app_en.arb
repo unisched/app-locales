@@ -557,5 +557,7 @@
     }
   },
   "settingsPageSectionAppearanceGlassEffects": "Glass effects",
-  "settingsPageSectionAppearanceGlassEffectsDescription": "Control the blur and transparency of the app interface"
+  "settingsPageSectionAppearanceGlassEffectsDescription": "Control the blur and transparency of the app interface",
+  "unifiedSearchTypeInstitution": "University",
+  "unifiedSearchTypeSchedule": "Schedule"
 }
