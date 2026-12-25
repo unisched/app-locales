@@ -555,5 +555,7 @@
   "scheduleFeatureViewModeWeek": "Wochenansicht",
   "scheduleFeatureViewModeShowWeek": "Woche anzeigen",
   "scheduleFeatureViewModeShowDay": "Tag anzeigen",
-  "scheduleFeatureAnnouncementDismiss": "Ankündigung ausblenden"
+  "scheduleFeatureAnnouncementDismiss": "Ankündigung ausblenden",
+  "unifiedSearchTypeInstitution": "Universität",
+  "unifiedSearchTypeSchedule": "Zeitplan"
 }
