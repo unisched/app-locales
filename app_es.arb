@@ -305,7 +305,7 @@
   "userBottomSheetActionProfile": "Mi perfil",
   "userBottomSheetActionSettings": "Ajustes",
   "avatarBottomSheetCaption": "Este es tu avatar exclusivo de Unisched",
-  "avatarBottomSheetDescription": "Lo hemos creado a partir de tus datos, utilizando el algoritmo abierto BoringAvatars™.",
+  "avatarBottomSheetDescription": "Lo hemos creado a partir de tus datos, utilizando el algoritmo abierto DiceBear™ Thumbs.",
   "avatarBottomSheetShareAction": "Compartir",
   "avatarBottomSheetShareActionError": "Ocurrió un error al compartir el avatar. Contacte con el servicio técnico",
   "avatarBottomSheetShareTitle": "Mi avatar en Unisched",
